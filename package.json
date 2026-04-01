@@ -40,5 +40,10 @@
   },
   "engines": {
     "node": "20.x"
+  },
+  "vercel": {
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "framework": "vite"
   }
 }
